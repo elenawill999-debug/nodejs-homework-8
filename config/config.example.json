@@ -1,0 +1,12 @@
+{
+    "development": {
+        "username": "product_user",
+        "password": "YOUR_PASSWORD",
+        "database": "books_db",
+        "host": "localhost",
+        "dialect": "mysql",
+        "dialectOptions": {
+            "allowPublicKeyRetrieval": true
+        }
+    }
+}
